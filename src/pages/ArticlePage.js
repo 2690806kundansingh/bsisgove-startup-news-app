@@ -29,6 +29,9 @@ const ArticlePage = () => {
   const { id } = useParams();
   const [article, setArticle] = useState(null);
   const [loading, setLoading] = useState(true);
+  
+  // ✅ Add this
+  const theme = useTheme();
 
   useEffect(() => {
     const fetchArticle = async () => {
