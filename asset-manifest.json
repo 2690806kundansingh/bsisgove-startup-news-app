@@ -1,0 +1,12 @@
+{
+  "files": {
+    "main.js": "/bsisgove-startup-news-app/static/js/main.a1d27a80.js",
+    "static/js/488.607dd935.chunk.js": "/bsisgove-startup-news-app/static/js/488.607dd935.chunk.js",
+    "index.html": "/bsisgove-startup-news-app/index.html",
+    "main.a1d27a80.js.map": "/bsisgove-startup-news-app/static/js/main.a1d27a80.js.map",
+    "488.607dd935.chunk.js.map": "/bsisgove-startup-news-app/static/js/488.607dd935.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.a1d27a80.js"
+  ]
+}
