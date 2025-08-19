@@ -2,7 +2,8 @@
   "name": "frontend",
   "version": "0.1.0",
   "private": true,
-  "homepage": "http://2690806kundansingh.github.io/bsisgove-startup-news-app",
+  "homepage": "https://2690806kundansingh.github.io/bsisgove-startup-news-app",
+
   "dependencies": {
     "@emotion/react": "^11.11.1",
     "@emotion/styled": "^11.11.0",
